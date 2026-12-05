@@ -1,6 +1,15 @@
-
-# VERIFICACION DE LA FASE 5
-# Evaluacion del compromiso de cada sesion
+"""# ==============================================================================
+# FASE 5 - EVALUACIÓN FINAL POA
+# Herramienta para evaluar el nivel de compromiso de cada sesión
+# ==============================================================================
+# Presentado por: Maribel Gomez Orozco
+# Documento / CC1056868217
+# Programa: Ingeniería de Sistemas
+# Curso: Fundamentos de Programación
+# Grupo: 213022
+# Código Fuente: Autoría propia
+# ==============================================================================
+"""
 
 def clasificar_compromiso(duracion, clics):
 
