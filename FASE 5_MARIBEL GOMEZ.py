@@ -49,3 +49,26 @@ for numero, prueba in enumerate(pruebas, start=1):
     print("-------------------------")
 
 print("TODAS LAS PRUEBAS FUERON APROBADAS")
+"""
+## Pruebas de Escritorio y Ejecución
+### Datos de entrada
+
+| ID Cliente | Duración (s) | Número de Clics |
+| :--- | :---: | :---: |
+| C001 | 210 | 10 |
+| C002 | 45 | 2 |
+| C003 | 120 | 5 |
+| C004 | 200 | 9 |
+| C005 | 30 | 1 |
+### Salida esperada en consola###
+INFORME DE COMPROMISO DE CLIENTES POR SESIÓN
+========================================================
+ID Cliente      | Duración (s)   | Clics    | Compromiso
+--------------------------------------------------------
+C001            | 210            | 10       | Alto
+C002            | 45             | 2        | Bajo
+C003            | 120            | 5        | Medio
+C004            | 200            | 9        | Alto
+C005            | 30             | 1        | Bajo
+=======================================================...),
+"""
