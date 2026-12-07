@@ -7,7 +7,7 @@
 - **Estudiante:** Maribel Gomez Orozco
 - **Programa académico:** Ingeniería de Sistemas
 - **Curso:** Fundamentos de Programación
-- **Grupo:** 213022
+- **Grupo:** 213022 A 2204
 - **Universidad:** Universidad Nacional Abierta y a Distancia – UNAD
 - **Código fuente:** Autoría propia.
 
